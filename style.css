@@ -140,6 +140,26 @@ main {
   margin-bottom: 16px;
 }
 
+.cta-form{
+  margin-top: 16px;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.cta-form input{
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: none;
+  width: 220px;
+  max-width: 70%;
+}
+
+#ctaMessage{
+  margin-top: 12px;
+  font-size: 14px;
+}
+
 /* Footer */
 footer {
   text-align: center;

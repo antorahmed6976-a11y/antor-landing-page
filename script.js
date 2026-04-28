@@ -69,3 +69,21 @@ for(let i = 0; i < services.length; i++){
   // featuresGrid এর ভেতরে card এপেন্ড করি
   featuresGrid.appendChild(card);
 }
+
+// CTA Form
+const emailInput = document.querySelector("#emailInput");
+const ctaSubmit = document.querySelector("#ctaSubmit");
+const ctaMessage = document.querySelector("#ctaMessage");
+
+ctaSubmit.addEventListener("click",function(){
+  const email = emailInput.value;
+
+  if(email === ""){
+    ctaMessage.textContent = "Pleace enter your email to continue."
+    ctaMessage.style.color = "yellow";
+  }else{
+    ctaMessage.textContent = `Thanks, ${email}! I will contact you soon.`;
+    ctaMessage.style.color = "lightgreen";
+    emailInput.value = "";
+  }
+});
